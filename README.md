@@ -22,32 +22,51 @@ This project uses **OpenCV** and **MediaPipe** to track your fingers in real-tim
     *   **Next Note Prediction**: Suggests the next note in the scale.
     *   **Tips**: Provides real-time advice on your playing.
 
-## 🚀 Installation
+## 🚀 Installation & Setup
 
-1.  **Clone the repository**:
+### Prerequisites
+*   Python 3.8 or higher installed on your system.
+*   A webcam.
+
+### Step-by-Step Guide
+
+1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/your-username/virtual-piano-assistant.git
+    git clone https://github.com/SeninAshraf/virtual-piano-assistant.git
     cd virtual-piano-assistant
     ```
 
-2.  **Install Dependencies**:
+2.  **Create a Virtual Environment (Recommended)**
+    *   **Mac/Linux**:
+        ```bash
+        python3 -m venv venv
+        source venv/bin/activate
+        ```
+    *   **Windows**:
+        ```bash
+        python -m venv venv
+        venv\Scripts\activate
+        ```
+
+3.  **Install Dependencies**
     ```bash
     pip install -r requirements.txt
     ```
 
 ## 🎮 How to Play
 
-1.  **Run the App**:
+1.  **Run the Application**
     ```bash
     python main.py
     ```
+    *(Use `python3 main.py` if on Mac/Linux)*
 
 2.  **Controls**:
-    *   **Play**: Use your **Index Finger** to tap keys on the screen.
-    *   **'s'**: Switch to **Song Mode** (Rhythm Game).
-    *   **'f'**: Switch to **Free Play**.
-    *   **'r'**: Restart (when in Game Over).
-    *   **'q'**: Quit.
+    *   **Play**: Strike down firmly with your **Index Finger** to play a key.
+    *   **'s'**: Start **Song Mode** (Rhythm Game).
+    *   **'f'**: Return to **Free Play**.
+    *   **'r'**: **Restart** (during Game Over).
+    *   **'q'**: **Quit** the app.
 
 ## 🛠️ Technology Stack
 *   **Python 3**: Core logic.
@@ -56,8 +75,13 @@ This project uses **OpenCV** and **MediaPipe** to track your fingers in real-tim
 *   **Pygame**: Low-latency sound playback.
 *   **NumPy**: Math and sound wave generation.
 
+## ❓ Troubleshooting
+*   **App crashes immediately?** Ensure your webcam is connected and allowed.
+*   **"Module not found"?** Make sure you activated your virtual environment and ran `pip install -r requirements.txt`.
+*   **Keys not playing?** Try tapping faster and more vertically, like pressing a real button. The app uses velocity detection to prevent accidental slides.
+
 ## 📸 Screenshots
 *(Add your screenshots here!)*
 
 ---
-*Created with ❤️ by [Millu]*
+*Created with ❤️ by Millu & Senin*
